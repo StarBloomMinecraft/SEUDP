@@ -1,4 +1,4 @@
-//Example copy from BlarionAntiCheat (My another project)
+//An example copy from BlarionAntiCheat (My another project)
 
 import { world, system } from "@minecraft/server";
 import config from "./config.js";
